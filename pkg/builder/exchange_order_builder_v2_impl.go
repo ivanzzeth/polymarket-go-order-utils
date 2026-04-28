@@ -206,6 +206,10 @@ func (e *ExchangeOrderBuilderV2Impl) BuildOrderSignatureV2(s Signer, order *mode
 		return nil, err
 	}
 
+	// Remove EIP712Domain from types before signing (matches TypeScript implementation)
+	// This is required for correct signature generation
+	delete(typedData.Types, "EIP712Domain")
+
 	signature, err := s.SignTypedData(typedData)
 	if err != nil {
 		return nil, err
