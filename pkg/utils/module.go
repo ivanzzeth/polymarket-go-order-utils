@@ -20,6 +20,10 @@ func GetVerifyingContractAddress(chainId *big.Int, contract model.VerifyingContr
 		return contracts.Exchange, nil
 	case model.NegRiskCTFExchange:
 		return contracts.NegRiskExchange, nil
+	case model.CTFExchangeV2:
+		return contracts.ExchangeV2, nil
+	case model.NegRiskCTFExchangeV2:
+		return contracts.NegRiskExchangeV2, nil
 	}
 
 	return common.Address{}, fmt.Errorf("invalid contract")

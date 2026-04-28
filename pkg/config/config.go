@@ -14,6 +14,9 @@ type Contracts struct {
 	NegRiskAdapter   common.Address
 	Collateral       common.Address
 	Conditional      common.Address
+	// V2 contracts
+	ExchangeV2        common.Address
+	NegRiskExchangeV2 common.Address
 }
 
 var (
@@ -25,6 +28,9 @@ var (
 		NegRiskAdapter:   common.HexToAddress("0xd91E80cF2E7be2e162c6513ceD06f1dD0dA35296"),
 		Collateral:       common.HexToAddress("0x9c4e1703476e875070ee25b56a58b008cfb8fa78"),
 		Conditional:      common.HexToAddress("0x69308FB512518e39F9b16112fA8d994F4e2Bf8bB"),
+		// V2 contracts
+		ExchangeV2:        common.HexToAddress("0xE111180000d2663C0091e4f400237545B87B996B"),
+		NegRiskExchangeV2: common.HexToAddress("0xe2222d279d744050d28e00520010520000310F59"),
 	}
 
 	_MATIC_CONTRACTS = &Contracts{
@@ -35,6 +41,9 @@ var (
 		NegRiskAdapter:   common.HexToAddress("0xd91E80cF2E7be2e162c6513ceD06f1dD0dA35296"),
 		Collateral:       common.HexToAddress("0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174"),
 		Conditional:      common.HexToAddress("0x4D97DCd97eC945f40cF65F87097ACe5EA0476045"),
+		// V2 contracts
+		ExchangeV2:        common.HexToAddress("0xE111180000d2663C0091e4f400237545B87B996B"),
+		NegRiskExchangeV2: common.HexToAddress("0xe2222d279d744050d28e00520010520000310F59"),
 	}
 )
 

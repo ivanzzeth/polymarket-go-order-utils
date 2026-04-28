@@ -206,10 +206,9 @@ func (e *ExchangeOrderBuilderV2Impl) BuildOrderSignatureV2(s Signer, order *mode
 		return nil, err
 	}
 
-	// Remove EIP712Domain from types before signing (matches TypeScript implementation)
-	// This is required for correct signature generation
-	delete(typedData.Types, "EIP712Domain")
-
+	// Note: Unlike TypeScript (Viem/Ethers), Go ethsig requires EIP712Domain in types
+	// TypeScript libraries have EIP712Domain built-in, so they delete it from user-provided types
+	// Go implementation needs it explicitly for domain hashing
 	signature, err := s.SignTypedData(typedData)
 	if err != nil {
 		return nil, err
