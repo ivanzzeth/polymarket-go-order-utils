@@ -8,8 +8,8 @@ import (
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ivanzzeth/ethsig"
-	polymarketcontracts "github.com/ivanzzeth/polymarket-go-contracts"
-	"github.com/ivanzzeth/polymarket-go-order-utils/pkg/model"
+	polymarketcontracts "github.com/ivanzzeth/polymarket-go-contracts/v2"
+	"github.com/ivanzzeth/polymarket-go-order-utils/v2/pkg/model"
 	"github.com/stretchr/testify/assert"
 )
 

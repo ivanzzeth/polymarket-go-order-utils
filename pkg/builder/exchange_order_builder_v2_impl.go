@@ -8,8 +8,8 @@ import (
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ivanzzeth/ethsig"
 	"github.com/ivanzzeth/ethsig/eip712"
-	"github.com/ivanzzeth/polymarket-go-order-utils/pkg/model"
-	"github.com/ivanzzeth/polymarket-go-order-utils/pkg/utils"
+	"github.com/ivanzzeth/polymarket-go-order-utils/v2/pkg/model"
+	"github.com/ivanzzeth/polymarket-go-order-utils/v2/pkg/utils"
 )
 
 type ExchangeOrderBuilderV2Impl struct {

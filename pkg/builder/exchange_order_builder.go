@@ -1,7 +1,7 @@
 package builder
 
 import (
-	"github.com/ivanzzeth/polymarket-go-order-utils/pkg/model"
+	"github.com/ivanzzeth/polymarket-go-order-utils/v2/pkg/model"
 )
 
 //go:generate mockery --name ExchangeOrderBuilder

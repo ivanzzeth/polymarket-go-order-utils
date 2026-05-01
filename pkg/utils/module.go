@@ -5,8 +5,8 @@ import (
 	"math/big"
 
 	"github.com/ethereum/go-ethereum/common"
-	"github.com/ivanzzeth/polymarket-go-order-utils/pkg/config"
-	"github.com/ivanzzeth/polymarket-go-order-utils/pkg/model"
+	"github.com/ivanzzeth/polymarket-go-order-utils/v2/pkg/config"
+	"github.com/ivanzzeth/polymarket-go-order-utils/v2/pkg/model"
 )
 
 func GetVerifyingContractAddress(chainId *big.Int, contract model.VerifyingContract) (common.Address, error) {
