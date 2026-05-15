@@ -14,7 +14,7 @@ lint:
 	@echo "----------------------------------------------------------------"
 	@echo " ⚙️  Linting code..."
 	@echo "----------------------------------------------------------------"
-	go install github.com/golangci/golangci-lint/cmd/golangci-lint@v1.54.2
+	go install github.com/golangci/golangci-lint/cmd/golangci-lint@v1.64.8
 	golangci-lint run ./... -E gofmt --config=.golangci.yaml
 	go mod tidy
 	@echo "Linting complete!"

@@ -119,7 +119,7 @@ func (e *ExchangeOrderBuilderV2Impl) BuildOrderV2(orderData *model.OrderDataV2) 
 		MakerAmount:   makerAmount,
 		TakerAmount:   takerAmount,
 		Side:          new(big.Int).SetInt64(int64(orderData.Side)),
-		SignatureType:  new(big.Int).SetInt64(int64(orderData.SignatureType)),
+		SignatureType: new(big.Int).SetInt64(int64(orderData.SignatureType)),
 		Timestamp:     timestamp,
 		Metadata:      metadata,
 		Builder:       builder,

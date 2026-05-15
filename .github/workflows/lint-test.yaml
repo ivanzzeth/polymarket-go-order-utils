@@ -29,4 +29,4 @@ jobs:
 
 env:
   GH_ACCESS_TOKEN: ${{ secrets.GH_ACCESS_TOKEN }}
-  GO_VERSION: '1.21'
+  GO_VERSION: '1.24'

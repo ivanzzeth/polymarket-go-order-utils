@@ -32,7 +32,7 @@ run:
   # If false (default) - golangci-lint acquires file lock on start.
   allow-parallel-runners: true
 
-  go: '1.21'
+  go: '1.24'
 
 # output configuration options
 output:
